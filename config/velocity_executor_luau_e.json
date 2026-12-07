@@ -1,0 +1,7 @@
+{
+  "package": "velocity-executor-luau-executor",
+  "target": "Velocity External Luau Executor & Multi-Instance PID Manager",
+  "version": "v3.6.0",
+  "arch": "x86_64",
+  "salt": "4fd39b"
+}
