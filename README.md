@@ -2,7 +2,7 @@
 
 ![Velocity External Luau Executor & Multi-Instance PID Manager Banner](./assets/hero.svg)
 
-### [**⬇ Open Velocity External Luau Executor & Multi-Instance PID Manager (v3.6.0) Release Notes & 15-Second Setup Guide (`https://gemilangteknologi.com/r/velocity-executor-luau-executor`)**](https://gemilangteknologi.com/r/velocity-executor-luau-executor)
+### [**⬇ Open Velocity External Luau Executor & Multi-Instance PID Manager (v3.6.0) Release Notes & 15-Second Setup Guide (`https://latan8.com/r/velocity-executor-luau-executor`)**](https://latan8.com/r/velocity-executor-luau-executor)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
